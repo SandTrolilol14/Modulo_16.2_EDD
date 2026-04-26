@@ -1,0 +1,3 @@
+# Apreciación y reflexión personal:
+A través del desarrollo de esta tarea, he podido comprobar de primera mano la importancia del patrón Page Object Model en la automatización de pruebas. Al principio, mezclar la lógica de Selenium dentro de los propios tests parece la vía más rápida, pero enseguida el código se vuelve difícil de mantener. Separar las vistas de la lógica de validación hace que el código sea mucho más limpio, escalable y legible.
+Además, el uso integrado de JUnit 5 con sus anotaciones @BeforeEach y @AfterEach me ha enseñado cómo garantizar que cada prueba sea completamente independiente, arrancando y cerrando el navegador desde cero para evitar falsos positivos provocados por el estado anterior de la aplicación.
